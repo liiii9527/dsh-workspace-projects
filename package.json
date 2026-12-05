@@ -1,0 +1,54 @@
+{
+  "name": "dsh-workspace-projects",
+  "version": "1.0.0",
+  "description": "Workspace project panel for DeepSeek Harness: scans the workspace, shows size, activity and git, and can open, reveal, trash or delete a project directory.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liiii9527/dsh-workspace-projects.git"
+  },
+  "homepage": "https://github.com/liiii9527/dsh-workspace-projects",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "workspace",
+    "projects",
+    "dashboard"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout/client",
+        "@deepseek-ai/dsh-client-ui-sidebar/client",
+        "@deepseek-ai/dsh-client-locale/client"
+      ]
+    }
+  }
+}

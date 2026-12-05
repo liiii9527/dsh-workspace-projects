@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Workspace projects",
+    "description": "A left-sidebar panel listing workspace project directories with size, activity and git; open, reveal, trash or delete a project.",
+    "detail": "docs/DETAIL.md"
+  },
+  "panel": "Projects"
+}
